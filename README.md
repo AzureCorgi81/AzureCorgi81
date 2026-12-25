@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm AzureCorgi81 🌊
 
-<!--
-**AzureCorgi81/AzureCorgi81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Finnish native, Greek speaker
 
-Here are some ideas to get you started:
+I'm a researcher. Making bits behave.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- `TypeScript & React`
+- `Bash`
+- `Java & Kotlin`
+- `Python & Flask`
+- `Elixir`
+- `Julia`
+
+## A few things about me
+
+- 🎯 Interested in clean code and Linux
+- 🗣️ Speaks Ukrainian, Portuguese & a bit of Vietnamese
+- 💬 Ask me about open source
+- 🔭 Currently building a self-hosted dashboard
